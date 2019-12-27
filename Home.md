@@ -20,11 +20,9 @@ https://drive.google.com/open?id=1b1ljUo6qFigBtcZGkXvJ9ZfxhcV4lVkJ
 
 Enlace al Drive del grupo C1 de Ingeniería del Software a los Informes despues del Mantenimiento:
 
-https://drive.google.com/open?id=1vMmNieiuUYx6ZIIVKM7O2WU-jNasjA4k
+https://drive.google.com/file/d/1A84x3g4URTUFdLFWLi5uNcuP07mPqWoH/view?usp=sharing
 
-https://drive.google.com/open?id=1i4b66cehI-Q3yFDEAU82w1CF2H_3DYnc
-
-https://drive.google.com/open?id=1G9PlaZbOUQdYNSNCSnDeAAPDOVHDa4sY
+https://drive.google.com/file/d/1A84x3g4URTUFdLFWLi5uNcuP07mPqWoH/view?usp=sharing
 
 Debido a que al eliminar el método loadDAO() como dice que lo hagamos el plugin PDM debido a que es un método sin usar, los test realizados en la practica de testing dejan de funcionar, hemos decidido dejar el método tal y como esta. Por otro lado, al eliminar el método, como hemos hecho anteriormente, son los informes que se generaban haciendo uso de los plugins:
 

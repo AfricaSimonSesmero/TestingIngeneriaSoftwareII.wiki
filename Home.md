@@ -25,3 +25,16 @@ https://drive.google.com/open?id=10HqyqGNPtZDWnZuGsZgU97rdYAKWTLyA
 https://drive.google.com/open?id=1v0K8o2yZ78o3JM0vlRs4otPl9tkr80-b
 
 https://drive.google.com/open?id=1nYxZd9UiUimJa36WJCXXdZ37soPyN00O
+
+Debido a que al eliminar el método:
+	@Autowired
+	private void loadDAO(CuentaDAO cuentaDao, MovimientoCuentaDAO movimientoDao, 
+			ClienteDAO clienteDAO, MovimientoTarjetaCreditoDAO movimientoTCDAO, TarjetaDebitoDAO          tarjetaDebitoDAO,TarjetaCreditoDAO tarjetaCreditoDAO) {
+		Manager.cuentaDAO = cuentaDao;
+		Manager.movimientoDAO = movimientoDao;
+		Manager.clienteDAO = clienteDAO;
+		Manager.movimientoTarjetaCreditoDAO = movimientoTCDAO;
+		Manager.tarjetaDebitoDAO = tarjetaDebitoDAO;
+		Manager.tarjetaCreditoDAO = tarjetaCreditoDAO;
+         }
+	
